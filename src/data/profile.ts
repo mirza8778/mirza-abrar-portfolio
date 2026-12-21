@@ -11,6 +11,5 @@ export const profile = {
 export const stats = [
   { value: experienceYears(), label: "Years of experience" },
   { value: "3", label: "Cloud platforms" },
-  { value: "24×7", label: "Production operations" },
   { value: "4", label: "Professional credentials" },
 ];

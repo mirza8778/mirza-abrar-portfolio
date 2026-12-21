@@ -12,7 +12,7 @@ export function Hero() {
   return (
     <div className="mz-hero">
       <div>
-        <p className="mz-pill">Technical Operations &amp; DevOps Support</p>
+        <p className="mz-pill">DevSecOps &amp; Cloud Operations </p>
         <h1>
           {profile.name}
           <span>.</span>
